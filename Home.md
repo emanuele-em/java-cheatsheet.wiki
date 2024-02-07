@@ -1,6 +1,3 @@
-Insipration: [https://leetcode.com/discuss/study-guide/1170715/java-data-structure-mostly-used-syntax](https://leetcode.com/discuss/study-guide/1170715/java-data-structure-mostly-used-syntax)
-
-
 # Non-Primitive
 
 ## Collection interface
