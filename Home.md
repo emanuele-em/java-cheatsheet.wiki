@@ -55,7 +55,7 @@ int i = arrList.indexOf(num);
 
 Cast to a primitive list, i.e. ArrayList<Integer> -> int[]
 ```
-int[] primArr = arrList.toArray();
+Integer[] primArr = arrList.toArray();
 ```
 
 Sorting
