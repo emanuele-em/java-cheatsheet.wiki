@@ -311,7 +311,7 @@ String str = new String();
 
 Check the size
 ```
-int size = str.size();
+int size = str.length();
 ```
 
 Convert to char array
